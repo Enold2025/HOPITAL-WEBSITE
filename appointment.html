@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>randevou</title>
+</head>
+<body>
+    <!--en tete-->
+      <header>
+           <img src="logo HEPT.JPEG" alt="logo lopital la" width="120">
+           <h1>Prendre un Rendez-vous</h1>
+ </header>
+
+          <hr>
+            
+          <!--menu-->
+          <nav>
+           <a href="index.html">Accueil</a>
+            <a href="doctors.html">Médecins</a>
+            <a href="appointment.html">Rendez-vous</a>
+            <a href="media.html">Médias</a>
+            <a href="contact.html">Contact</a>
+          </nav>
+           
+               <hr>
+               <p> S'il vous plait Veuillez remplir ce formulaire</p>
+               <form>
+                    <h2>Information personnelle</h2>
+                    <label>Nom</label><br>
+                    <input type="text" name="Nom" required><br><br>
+
+                    <label>Prenom</label><br>
+                    <input type="text" name="prenom" required><br><br>
+
+                    <label>Email:</label><br>
+                    <input type="email" name="email" required><br><br>
+
+                    <label>Telephone</label><br>
+                    <input type="number" name="telephone" required><br><br>
+
+                    <label>Adresse</label><br>
+                    <input type="text" name="adresse"><br><br>
+
+                    <label>Date de naissance</label><br>
+                    <input type="date" name="naissance"><br><br>
+                        <hr>
+                           <h2>Sexe</h2>
+                           <input type="radio" name="sexe" value="Masculin">
+                           <label>Masculin</label><br>
+
+                           <input type="radio" name="sexe" value="Feminin">
+                           <label>Feminin</label>
+
+                           <hr>
+                              <h2>Serices disponible</h2>
+                              <select name="Services">
+                                <option>Veuillez faire choix d'un service</option>
+                                <option>Consultation Generale</option>
+                                <option>Urgence</option>
+                                <option>Pédiatrie</option>
+                                <option>Neurologie</option>
+                                <option>Dermatologie</option>
+                                <option>Chirurgie</option>
+                                <option>Gynecologie</option>
+
+                              </select>
+                              <br><br>
+                              <h2>Date du Rendez-vous</h2>
+                              <label>Date:</label><br>
+                              <input type="date" name="Date_rdv"><br><br>
+
+                              <label>Heure:</label><br>
+                              <input type="time" name="Heure_rdv"><br><br>
+                              <hr>
+                                 <h2>Symptome</h2>
+                                 <input type="checkbox" name="symptome" value="Fievre">
+                                 <label>Fievre</label><br>
+
+                                 <input type="checkbox" name="symptome" value="Toux">
+                                 <label>Toux</label><br>
+
+                                 <input type="checkbox" name="symptome" value="Douleur">
+                                 <label>Douleur</label><br>
+
+                                 <input type="checkbox" name="symptome" value="Fatigue">
+                                 <label>Fatigue</label><br>
+
+                                 <input type="checkbox" name="symptomes" value="Autre">
+                                 <label>Autre</label>
+                                 <br><br>
+                                     <hr>
+
+                                        <h2>Description des symptomes</h2>
+
+                                        <textarea rows="8" cols="60"
+                                        placeholder="Veuillez décrire vos symptômes ou votre problème de santé..."></textarea>
+
+                                        <br><br>
+
+                                               <h2>Validation</h2>
+                                               <input type="submit" value="Envoyer">
+
+                                               <input type="reset" value="Annuler">
+
+               </form>
+                    <hr>
+</body>
+
+                                                     <footer>
+                                                            <a href="doctors.html">
+                                                                <bouton>page precedente--</bouton>
+                                                            </a>
+                                                            <a href="Media.html">
+                                                                <bouton>page suivante--</bouton>
+
+                                                            </a>
+                                                            <br>
+                                                            <br>
+                                                             <p>&copy; 2026 Hôpital Espoir pour Tous. Tous droits réservés.</p>
+                                                     </footer>
+                  
+
+</html>
